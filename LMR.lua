@@ -17,7 +17,7 @@ local player = game.Players.LocalPlayer
 local displayName = player.DisplayName or player.Name
 
 local window = library:AddWindow("LMRHUB - Muscle Legends", {
-    main_color = Color3.fromRGB(255, 212, 42),
+    main_color = Color3.fromRGB(255, 40, 40),
     min_size = Vector2.new(650, 870),
     can_resize = false,
 })
